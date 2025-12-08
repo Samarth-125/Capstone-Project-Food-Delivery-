@@ -1,7 +1,9 @@
-🍔 SnackBox
-A simple and responsive food ordering website built using HTML, CSS, and JavaScript.
+🍔 SnackBox – Simple Food Ordering Website : 
 
-🚀 Features
+A clean and responsive food ordering website built using HTML, CSS, and JavaScript.
+Includes restaurant listings, animations, form validation, typing effects, and beginner-friendly interactive features.
+
+🚀 Features: 
 Hero section with background video
 Typing animation in search bar
 Random food suggestion button
@@ -13,12 +15,12 @@ Contact form with basic validation
 Scroll-to-top button
 Fully responsive using Flexbox, Grid & media queries
 
-🛠️ Tech Used
+🛠️ Tech Used : 
 HTML
 CSS
 JavaScript
 
-Folder Structure
+Folder Structure : 
 
 /images      → all images & icons  
 index.html  {Home page of the Website :) }
