@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign Up — SnackBox</title>
+<link rel="stylesheet" href="capstone.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="brand">SnackBox</div>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="restaurant.html">Restaurants</a>
+    <a href="signup.html" class="active">Sign Up</a>
+  </nav>
+</header>
+
+<section class="auth-page">
+  <div class="auth-box">
+    <h2>Create Account</h2>
+
+    <form class="auth-form" id="signupForm" action="#">
+      <input type="text" name="fullname" placeholder="Aapka pura naam " required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="password" id="signupPass" name="password" placeholder="Create Password" required>
+      <input type="password" id="signupConfirm" placeholder="Confirm Password" required>
+      <button id="showPassSignup" type="button">Show Password</button>
+      <button class="btn primary" type="submit">Sign Up</button>
+    </form>
+
+    <p class="auth-switch">
+      Already have an account?
+      <a href="login.html">Login</a>
+    </p>
+  </div>
+</section>
+
+<button id="topBtn">↑</button>
+<script src="script.js"></script>
+</body>
+</html>

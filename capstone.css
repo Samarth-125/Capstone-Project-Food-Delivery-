@@ -1,0 +1,471 @@
+/* reset */
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont;
+}
+
+/* page background */
+body{
+ background:linear-gradient(180deg,#FFF8FF,#FFFBFF);
+ color:#3D2E3D;
+}
+
+/* navbar */
+.navbar{
+ padding:18px 28px;
+ background:rgba(255,255,255,0.9);
+ backdrop-filter:blur(6px);
+ border-bottom:1px solid rgba(0,0,0,0.06);
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ position:sticky;
+ top:0;
+ z-index:50;
+}
+
+.brand{
+ font-size:22px;
+ font-weight:800;
+ color:#6C4A6C;
+}
+
+.nav-links{
+ display:flex;
+ gap:14px;
+}
+
+.nav-links a{
+ text-decoration:none;
+ padding:8px 14px;
+ border-radius:10px;
+ font-weight:700;
+ color:#3D2E3D;
+ transition:.2s;
+}
+
+.nav-links a.active{
+ background:#FFF5E4;
+ box-shadow:0 6px 20px rgba(0,0,0,0.06);
+}
+
+.nav-links a:hover{
+ background:#ffe9d0;
+}
+
+/* hero section */
+.hero-video{
+ height:520px;
+ position:relative;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ overflow:hidden;
+}
+
+.hero-vid{
+ position:absolute;
+ inset:0;
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ filter:brightness(.82) saturate(1.03);
+ transition:.5s ease;
+}
+
+.hero-video:hover .hero-vid{
+ transform:scale(1.05);
+}
+
+.hero-video-overlay{
+ position:absolute;
+ inset:0;
+ background:rgba(0,0,0,0.25);
+}
+
+.hero-video-content{
+ position:relative;
+ z-index:2;
+ text-align:center;
+ color:#fff;
+ padding:0 20px;
+}
+
+.hero-video-content h1{
+ font-size:40px;
+ font-weight:800;
+ margin-bottom:8px;
+}
+
+.hero-video-content p{
+ color:rgba(255,255,255,0.9);
+ font-size:16px;
+}
+
+.hero-search{
+ margin-top:18px;
+ display:flex;
+ gap:12px;
+ flex-wrap:wrap;
+ justify-content:center;
+}
+
+.hero-input{
+ padding:12px 14px;
+ width:340px;
+ border-radius:12px;
+ border:none;
+ font-size:15px;
+}
+
+/* buttons */
+.btn{
+ padding:12px 18px;
+ border-radius:12px;
+ font-weight:800;
+ border:none;
+ cursor:pointer;
+ background:linear-gradient(90deg,#D9F7E8,#FFF6EB);
+ color:#3A2A3A;
+ transition:.2s;
+}
+
+.btn:hover{
+ transform:translateY(-3px);
+ opacity:.85;
+}
+
+/* pulse only on Continue button */
+.hero-search .primary{
+ animation:pulseBtn 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes pulseBtn{
+ from{transform:scale(1);}
+ to{transform:scale(1.06);}
+}
+
+/* sections general */
+.pastel-section{
+ padding:50px 20px;
+}
+
+.pastel-section h2{
+ text-align:center;
+ font-size:22px;
+ margin-bottom:24px;
+ color:#5A3A5A;
+}
+
+/* cuisines grid */
+.cuisine-circle-grid{
+ max-width:1100px;
+ margin:auto;
+ display:grid;
+ gap:22px;
+ grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+}
+
+.cuisine-circle{
+ text-align:center;
+ text-decoration:none;
+ color:#3D2E3D;
+ transition:.25s;
+}
+
+.cuisine-circle img{
+ width:140px;
+ height:140px;
+ border-radius:50%;
+ object-fit:cover;
+ box-shadow:0 10px 26px rgba(0,0,0,0.06);
+ margin-bottom:6px;
+ transition:.25s;
+}
+
+.cuisine-circle:hover{
+ transform:translateY(-6px) scale(1.05);
+}
+
+.cuisine-circle:hover img{
+ filter:brightness(1.05);
+}
+
+/* app buttons */
+.download{
+ text-align:center;
+}
+
+.app-badges{
+ margin-top:12px;
+ display:flex;
+ gap:14px;
+ justify-content:center;
+}
+
+.app-btn{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ padding:10px 16px;
+ background:#fff;
+ border-radius:12px;
+ box-shadow:0 10px 28px rgba(0,0,0,0.06);
+ text-decoration:none;
+ color:#3D2E3D;
+}
+
+.app-icon{
+ width:26px;
+ height:26px;
+}
+
+/* login/signup/contact boxes */
+.auth-page{
+ padding:60px 20px;
+ display:flex;
+ justify-content:center;
+}
+
+.auth-box{
+ background:#fff;
+ padding:28px;
+ border-radius:14px;
+ width:100%;
+ max-width:400px;
+ box-shadow:0 14px 40px rgba(0,0,0,0.06);
+ text-align:center;
+}
+
+.auth-form{
+ display:flex;
+ flex-direction:column;
+ gap:12px;
+ margin-top:14px;
+}
+
+.auth-form input{
+ padding:12px 14px;
+ border-radius:12px;
+ border:1px solid rgba(0,0,0,0.12);
+}
+
+.auth-switch{
+ margin-top:14px;
+ color:#6C5A6C;
+}
+
+.auth-switch a{
+ font-weight:700;
+ color:#5A3A5A;
+ text-decoration:none;
+}
+
+/* footer */
+.footer-modern{
+ background:#0b0b0b;
+ color:#fff;
+ padding:40px 20px;
+ margin-top:40px;
+}
+
+.footer-inner{
+ max-width:1200px;
+ margin:auto;
+}
+
+.footer-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+}
+
+.footer-head{
+ font-weight:800;
+ padding:10px 14px;
+ border-radius:10px;
+ background:rgba(255,255,255,0.08);
+ margin-bottom:12px;
+}
+
+.footer-col a{
+ display:block;
+ color:rgba(255,255,255,0.85);
+ margin-bottom:10px;
+ text-decoration:none;
+}
+
+.footer-col a:hover{
+ color:rgba(255,255,255,0.65);
+}
+
+.social-row{
+ display:flex;
+ gap:10px;
+}
+
+/* social icons */
+.social-circle{
+ width:40px;
+ height:40px;
+ background:#fff;
+ border-radius:50%;
+ overflow:hidden;
+}
+
+.social-circle img{
+ width:100%;
+ height:100%;
+}
+
+/* footer contact */
+.footer-contact{
+ text-align:center;
+ color:rgba(255,255,255,0.8);
+ margin-top:20px;
+}
+
+.contact-line{
+ margin-bottom:8px;
+}
+
+/* responsive */
+@media(max-width:850px){
+ .footer-grid{
+  grid-template-columns:1fr;
+ }
+}
+
+@media(max-width:600px){
+ .hero-video-content h1{
+  font-size:28px;
+ }
+ .cuisine-circle img{
+  width:120px;
+  height:120px;
+ }
+}
+
+/* cities list */
+.cities-row{
+ max-width:1100px;
+ margin:auto;
+ display:flex;
+ flex-wrap:wrap;
+ gap:12px;
+ justify-content:center;
+}
+
+/* cities hover animation */
+.city{
+ padding:12px 20px;
+ background:#FFF5E4;
+ border-radius:12px;
+ box-shadow:0 10px 28px rgba(0,0,0,0.06);
+ font-weight:700;
+ transition:.25s;
+}
+
+.city:hover{
+ transform:translateY(-6px);
+}
+
+/* restaurant cards */
+.rest-grid{
+ max-width:1100px;
+ margin:auto;
+ display:grid;
+ gap:22px;
+ grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+
+.rest-card{
+ background:#fff;
+ border-radius:14px;
+ box-shadow:0 10px 25px rgba(0,0,0,0.08);
+ overflow:hidden;
+ transition:.25s;
+}
+
+.rest-card:hover{
+ transform:scale(1.03);
+ box-shadow:0 15px 30px rgba(0,0,0,0.12);
+}
+
+.rest-card img{
+ width:100%;
+ height:160px;
+ object-fit:cover;
+}
+
+.rest-info{
+ padding:14px;
+}
+
+.rest-info h3{
+ font-size:18px;
+ margin-bottom:4px;
+}
+
+.rest-info p{
+ color:#786D78;
+ font-size:14px;
+ margin-bottom:8px;
+}
+
+.rate{
+ font-weight:700;
+ color:#2E7D32;
+ margin-right:8px;
+}
+
+.time{
+ color:#444;
+ font-size:14px;
+}
+
+/* smooth scroll + top button */
+html{
+ scroll-behavior:smooth;
+}
+
+#topBtn{
+ position:fixed;
+ right:20px;
+ bottom:20px;
+ padding:8px 12px;
+ border:none;
+ border-radius:50%;
+ background:#3D2E3D;
+ color:#fff;
+ cursor:pointer;
+ display:none;
+ font-size:16px;
+}
+
+/* suggest food button extra hover */
+#suggestFood{
+ transition:.25s;
+}
+
+#suggestFood:hover{
+ transform:scale(1.05) translateY(-3px);
+}
+
+/* confetti pieces after signup */
+.confetti-piece{
+ position:fixed;
+ width:8px;
+ height:14px;
+ top:-10px;
+ background:#ff4d4d;
+ animation:confettiFall 2.6s linear forwards;
+ z-index:990;
+}
+
+@keyframes confettiFall{
+ 0%{transform:translateY(0) rotate(0);}
+ 100%{transform:translateY(110vh) rotate(360deg);}
+}
